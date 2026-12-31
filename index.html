@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manufacturing Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Manufacturing Production Dashboard</h1>
+    <p>DevOps CI/CD Practice Project</p>
+  </header>
+  <main>
+    <section class="dashboard">
+      <div class="card"><h3>Today's Target</h3><h2>1200</h2></div>
+      <div class="card"><h3>Production Completed</h3><h2 id="produced">1050</h2></div>
+      <div class="card"><h3>Rejected Units</h3><h2>25</h2></div>
+    </section>
+    <section class="production">
+      <h2>Production Details</h2>
+      <table>
+        <thead><tr><th>Production Line</th><th>Target</th><th>Actual</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Line 1</td><td>400</td><td>380</td><td>Running</td></tr>
+          <tr><td>Line 2</td><td>400</td><td>350</td><td>Running</td></tr>
+          <tr><td>Line 3</td><td>400</td><td>320</td><td>Running</td></tr>
+        </tbody>
+      </table>
+      <button type="button" onclick="updateProduction()">Update Production</button>
+    </section>
+  </main>
+  <footer><p>Manufacturing DevOps Project | Version 1.0</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
